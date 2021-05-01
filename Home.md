@@ -1,5 +1,4 @@
-![](https://drive.google.com/file/d/1rAJ2I9Avgg410k62Qtb9RWaae02hhleK/view?usp=sharing)
-
+![](https://user-images.githubusercontent.com/83486989/116786126-aa8fcd80-aa62-11eb-8c6a-0dd363212080.png)
 # **# C.A.P.E.**
 # **Consumer Advocacy Peer Educators**
 
