@@ -1,1 +1,1 @@
-![img](/Users/kayla.gregg/Desktop/C.A.P.E. Logo.png)
+![](https://user-images.githubusercontent.com/83486989/116786126-aa8fcd80-aa62-11eb-8c6a-0dd363212080.png)
