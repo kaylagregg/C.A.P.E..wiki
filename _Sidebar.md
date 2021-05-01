@@ -1,0 +1,1 @@
+![alt text for screen readers](/Users/kayla.gregg/Desktop/C.A.P.E. Logo.png "Text to show on mouseover")
