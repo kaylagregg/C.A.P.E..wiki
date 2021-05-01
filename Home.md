@@ -1,4 +1,4 @@
-![](file:///Users/kayla.gregg/Library/Mobile%20Documents/com~apple~CloudDocs/C.A.P.E.%20Logo.pdf)
+![](https://drive.google.com/file/d/1rAJ2I9Avgg410k62Qtb9RWaae02hhleK/view?usp=sharing)
 
 # **# C.A.P.E.**
 # **Consumer Advocacy Peer Educators**
